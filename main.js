@@ -8,7 +8,7 @@ let elapsedTime = 0;
 let timerInterval;
 
 function displayTime () {
-    const currentTime = new Date(Date.now() - startTime);
+    const currentTime = new Date(Date.now() - startTime + elapsedTime);
     const h = String(currentTime.getHours()-9);
     const m = String(currentTime.getMinutes());
     const s = String(currentTime.getSeconds());
